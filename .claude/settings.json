@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(curl -s -L --max-time 30 \"https://www.ocnpromociones.com/en\" -o /tmp/ocn_main.html)",
+      "Read(//tmp/**)",
+      "Bash(curl -s -L --max-time 30 \"https://www.ocnpromociones.com/en/about\" -o /tmp/ocn_about.html)",
+      "Bash(curl -s -L --max-time 30 \"https://www.ocnpromociones.com/en/projects\" -o /tmp/ocn_projects.html)",
+      "Bash(curl -s -L --max-time 30 \"https://www.ocnpromociones.com/en/contact\" -o /tmp/ocn_contact.html)",
+      "WebFetch(domain:www.ocnpromociones.com)",
+      "Bash(curl -s -L --max-time 30 -H \"User-Agent: Mozilla/5.0 \\(Windows NT 10.0; Win64; x64\\) AppleWebKit/537.36 \\(KHTML, like Gecko\\) Chrome/120.0.0.0 Safari/537.36\" -H \"Accept: text/html,application/xhtml+xml\" -H \"Accept-Language: en-US,en;q=0.9\" \"https://www.ocnpromociones.com/en\" -o /c/tmp/ocn_main.html)",
+      "Bash(echo \"---EXIT: $?---\")",
+      "Read(//c/tmp/**)",
+      "Bash(mkdir -p /tmp/ocn)",
+      "Bash(curl -v -L --max-time 30 -H \"User-Agent: Mozilla/5.0 \\(Windows NT 10.0; Win64; x64\\) AppleWebKit/537.36 \\(KHTML, like Gecko\\) Chrome/120.0.0.0 Safari/537.36\" \"https://www.ocnpromociones.com/en\" -o /tmp/ocn/main.html)"
+    ]
+  }
+}

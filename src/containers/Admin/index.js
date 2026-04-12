@@ -1,11 +1,8 @@
-import { Swiper } from "../../components";
-import { useEffect } from "react";
-
 const Index = (props) => {
   return (
-    <div className="w-full h-full flex flex-col">
-      <span>Admin</span>
-      <img src="https://nigeriapropertyzone.com.ng/wp-content/uploads/2023/01/dbua.jpg"></img>
+    <div className="w-full h-full flex flex-col items-center justify-center bg-cream">
+      <span className="font-display text-2xl text-dark">Admin Panel</span>
+      <p className="text-text-light text-sm mt-2">Coming soon</p>
     </div>
   );
 };

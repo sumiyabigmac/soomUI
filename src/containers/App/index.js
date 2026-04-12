@@ -37,8 +37,9 @@ const Index = () => {
       wave={{ showEffect: showInsetEffect }}
       theme={{
         token: {
-          colorPrimary: "#f1641e",
-          buttonColor: "#f1641e",
+          colorPrimary: "#c8a55b",
+          buttonColor: "#c8a55b",
+          fontFamily: 'Graphik Webfont, -apple-system, Helvetica Neue, Arial, sans-serif',
         },
       }}
     >
@@ -56,7 +57,7 @@ const Index = () => {
 
         <div ref={scrollRef} className="h-full overflow-y-auto">
           <Routes>
-            {MENUS.map((item, i) => {
+            {MENUS.map((item) => {
               const { component, path, requireAuth } = item;
               return (
                 <Route
